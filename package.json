@@ -1,0 +1,14 @@
+{
+    "name": "bayharbourexports-backend",
+    "version": "1.0.0",
+    "description": "Backend server for BayHarbourExports to save queries",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "express": "^4.18.2",
+      "body-parser": "^1.20.2"
+    }
+  }
+  

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | BayHarbourExports</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Poppins', sans-serif; background-color: #fff; color: #000; }
+    .logo-text { font-family: 'Montserrat', sans-serif; }
+    a { transition: color 0.3s ease; }
+    a:hover { color: #1f2937; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white border-b border-gray-200">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-between py-4 px-6">
+
+      <!-- Logo Text -->
+      <div class="logo-text uppercase font-bold text-[#0B1F3A] mb-2 md:mb-0 leading-tight">
+        <span class="block text-3xl">BAYHARBOR</span>
+        <span class="block text-2xl">EXPORTS</span>
+      </div>
+
+      <!-- Logo Image & Info -->
+      <div class="flex items-center space-x-4">
+        <img src="images/logo.jpg" alt="BayHarbourExports Logo" class="h-12 w-auto" />
+        <div class="hidden md:block text-sm">
+          <p class="font-semibold">+91 8800826659</p>
+          <p>Make A Call</p>
+          <p class="font-semibold">info@bayharbourexports.net.in</p>
+          <p>Get An Estimate</p>
+          <p class="font-semibold">Lucknow - 226012, India</p>
+          <p>Location</p>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="mt-4 md:mt-0">
+        <ul class="flex flex-col md:flex-row md:space-x-6 text-sm font-semibold">
+          <li><a href="index.html" class="hover:text-gray-800">Home</a></li>
+          <li><a href="aboutus.html" class="hover:text-gray-800">About Us</a></li>
+          <li class="relative group">
+            <a href="#" class="hover:text-gray-800 flex items-center">Our Products
+              <svg class="ml-1 w-3 h-3 fill-current" viewBox="0 0 20 20"><path d="M5 7l5 5 5-5H5z"/></svg>
+            </a>
+            <ul class="absolute left-0 mt-1 w-40 bg-white border border-gray-200 shadow-lg opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-opacity duration-200 z-10">
+              <li><a href="sugar.html" class="block px-4 py-2 hover:bg-gray-100">Sugar</a></li>
+              <li><a href="spices.html" class="block px-4 py-2 hover:bg-gray-100">Spices</a></li>
+              <li><a href="food-grains.html" class="block px-4 py-2 hover:bg-gray-100">Food Grains</a></li>
+              <li><a href="tea.html" class="block px-4 py-2 hover:bg-gray-100">Tea</a></li>
+              <li><a href="pulses.html" class="block px-4 py-2 hover:bg-gray-100">Pulses</a></li>
+              <li><a href="agro-feeds.html" class="block px-4 py-2 hover:bg-gray-100">Agro Feed</a></li>
+            </ul>
+          </li>
+          <li><a href="policy.html" class="hover:text-gray-800">Policy</a></li>
+          <li><a href="investors.html" class="hover:text-gray-800">Investors</a></li>
+          <li><a href="careers.html" class="hover:text-gray-800">Careers</a></li>
+          <li><a href="exports.html" class="hover:text-gray-800">Exports</a></li>
+          <li><a href="contact.html" class="text-[#0B1F3A]" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <main class="flex-grow container mx-auto px-6 py-12">
+    <h2 class="text-4xl font-bold text-center mb-8">Get in Touch</h2>
+
+    <div class="md:flex md:space-x-12">
+      <!-- Contact Info -->
+      <div class="md:w-1/2 space-y-6">
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Office Address</h3>
+          <p>BayHarbourExports Limited<br>SS-271 Sector C-1, LDA Colony<br>Kanpur Road, Lucknow - 226012, India</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Phone</h3>
+          <p class="font-semibold">+91 8800826659</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold mb-2">Email</h3>
+          <a href="mailto:info@bayharbourexports.net.in" class="text-blue-600 hover:underline">info@bayharbourexports.net.in</a>
+        </div>
+        <!-- Optional: Google Map Embed -->
+        <div class="mt-6">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18..."
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="md:w-1/2 mt-8 md:mt-0">
+        <form id="contactForm" class="bg-white p-6 rounded shadow-md space-y-6">
+          <div>
+            <label for="name" class="block text-sm font-semibold mb-1">Name</label>
+            <input type="text" id="name" name="name" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gray-700" />
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-1">Email</label>
+            <input type="email" id="email" name="email" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gray-700" />
+          </div>
+          <div>
+            <label for="subject" class="block text-sm font-semibold mb-1">Subject</label>
+            <input type="text" id="subject" name="subject" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gray-700" />
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-semibold mb-1">Message</label>
+            <textarea id="message" name="message" rows="4" required class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-gray-700"></textarea>
+          </div>
+          <button type="submit" class="w-full bg-[#0B1F3A] text-white font-semibold py-3 rounded hover:bg-gray-800 transition-colors">Send Message</button>
+          <p id="formStatus" class="mt-4 text-center text-sm"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-gray-200 py-8 mt-16">
+    <div class="container mx-auto px-6 text-sm text-gray-700">
+      <div class="md:flex md:justify-between md:space-x-12">
+        <div class="mb-6 md:mb-0">
+          <h4 class="font-semibold mb-2">Useful Links</n
